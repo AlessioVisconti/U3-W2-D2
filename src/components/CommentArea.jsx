@@ -50,7 +50,7 @@ function CommentArea({ asin }) {
       let response = await fetch("https://striveschool-api.herokuapp.com/api/comments/" + asin, {
         headers: {
           Authorization:
-            "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGU1NGI3YWU2ZjgxNTAwMTU2YTljMTUiLCJpYXQiOjE3NTk4NTc1MzAsImV4cCI6MTc2MTA2NzEzMH0.uThbS8LbGoyppjCZVgH0F9yQCMcpEPfL77kZgj7rY8U",
+            "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGNkMDk0YTZmMzAyMjAwMTUxMDgwYmIiLCJpYXQiOjE3NTk5MDcyOTQsImV4cCI6MTc2MTExNjg5NH0.-JGBLnxw_j90VBbB8zSAFdDnMdAsoUPglfZorhctBMg",
         },
       });
       console.log(response);

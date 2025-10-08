@@ -7,7 +7,7 @@ const SingleComment = ({ comment }) => {
         method: "DELETE",
         headers: {
           Authorization:
-            "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGNkMDk0YTZmMzAyMjAwMTUxMDgwYmIiLCJpYXQiOjE3NTk3NTI2MzksImV4cCI6MTc2MDk2MjIzOX0.63-yAm5PmrH8lGjRK-lKDPVavpR3zevatyO90mJLt3Q",
+            "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGNkMDk0YTZmMzAyMjAwMTUxMDgwYmIiLCJpYXQiOjE3NTk5MDcyOTQsImV4cCI6MTc2MTExNjg5NH0.-JGBLnxw_j90VBbB8zSAFdDnMdAsoUPglfZorhctBMg",
         },
       });
       if (response.ok) {
